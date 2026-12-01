@@ -1,4 +1,4 @@
-# Endothelial cell elongation and nuclear Hes1 under Notch activation and inhibition
+# Differentiation assays
 
 ## Overview
 
@@ -25,8 +25,8 @@ Workflow language: ImageJ macro, Python
 <tr>
 <th>Cell elongation<br>(day 5)</th>
 <td><img src="SampleData/Out/day5_notch_control_CDH5AF647_Image_3_AR_filtered_flat.png" width="260" alt="Day 5 control, cells color-coded by elongation"></td>
-<td><img src="SampleData/Out/day5_notch_act_CDH5AF647_Image_2_AR_filtered_flat.png" width="260" alt="Day 5 Notch activation, cells color-coded by elongation"></td>
-<td><img src="SampleData/Out/day5_notch_inh_CDH5AF647_Image_5_AR_filtered_flat.png" width="260" alt="Day 5 Notch inhibition, cells color-coded by elongation"></td>
+<td><img src="SampleData/Out/day5_notch_act_CDH5AF647_Image_2_AR_filtered_flat.png" width="260" alt="Day 5 Medium 1, cells color-coded by elongation"></td>
+<td><img src="SampleData/Out/day5_notch_inh_CDH5AF647_Image_5_AR_filtered_flat.png" width="260" alt="Day 5 Medium 2, cells color-coded by elongation"></td>
 </tr>
 <tr>
 <th>Nuclear Hes1<br>(day 5)</th>
