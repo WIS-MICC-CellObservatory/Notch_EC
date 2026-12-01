@@ -1,4 +1,4 @@
-# Differentiation assays
+# Differentiation Assays
 
 ## Overview
 
